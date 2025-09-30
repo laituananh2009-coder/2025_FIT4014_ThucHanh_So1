@@ -1,0 +1,168 @@
+BÀI TẬP 03: Sử dụng HTML Table, tạo trang web trình bày dữ liệu
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Exam Table</title>
+</head>
+<body>
+
+<table border="1" cellspacing="0" cellpadding="5">
+    <tr>
+        <th rowspan="2">Code</th>
+        <th rowspan="2">Name</th>
+        <th colspan="4">Exam</th>
+        <th colspan="4">2nd Exam</th>
+        <th colspan="2">Final Grade</th>
+    </tr>
+    <tr>
+        <th>Q1</th>
+        <th>Q2</th>
+        <th>Q3</th>
+        <th>Grade</th>
+        <th>Q1</th>
+        <th>Q2</th>
+        <th>Q3</th>
+        <th>Grade</th>
+        <th>NR</th>
+        <th>R</th>
+    </tr>
+    <tr>
+        <td>80549061</td>
+        <td>John</td>
+        <td>8</td>
+        <td>7</td>
+        <td>5</td>
+        <td>17.6</td>
+        <td>6</td>
+        <td>7</td>
+        <td>8</td>
+        <td>-</td>
+        <td>17.6</td>
+        <td>18</td>
+    </tr>
+    <tr>
+        <td>80549062</td>
+        <td>Mary</td>
+        <td>10%</td>
+        <td>50%</td>
+        <td>50%</td>
+        <td>6.8</td>
+        <td>100%</td>
+        <td>100%</td>
+        <td>50%</td>
+        <td>16.5</td>
+        <td>16.5</td>
+        <td>17</td>
+    </tr>
+    <tr>
+        <td>80549063</td>
+        <td>Claire</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>50%</td>
+        <td>50%</td>
+        <td>50%</td>
+        <td>10.0</td>
+        <td>10.0</td>
+        <td>10</td>
+    </tr>
+</table>
+
+</body>
+</html>
+BÀI TẬP 04: Tổ chức thảo luận để xác định bố cục, nhận định các kiểu phần tử sẽ cần xây
+dựng trang web có thành phần như bên dưới và tiến hành lập trình trang web
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Employee Form</title>
+</head>
+<body>
+  <h3>Basic Info</h3>
+  <form>
+    <label>Employee ID</label><br>
+    <input type="text" value="9"><br><br>
+
+    <label>Last Name</label><br>
+    <input type="text" value="Dodsworth"><br><br>
+
+    <label>First Name</label><br>
+    <input type="text" value="Anne"><br><br>
+
+    <label>Gender</label><br>
+    <input type="radio" name="gender"> Male
+    <input type="radio" name="gender"> Female
+    <input type="radio" name="gender"> XXX
+    <input type="radio" name="gender" checked> ZZZ <br><br>
+
+    <label>Title</label><br>
+    <input type="text" value="Sales Representative"><br><br>
+
+    <label>Suffix</label><br>
+    <input type="text" value="Ms."><br><br>
+
+    <label>BirthDate</label><br>
+    <input type="text" value="1969-07-02 00:00:00"><br><br>
+
+    <label>HireDate</label><br>
+    <input type="text" value="1994-11-15 00:00:00"><br><br>
+
+    <label>SSN # (if applicable)</label><br>
+    <input type="text"><br><br>
+
+    <label>Reports To</label><br>
+    <select>
+      <option>Buchanan</option>
+    </select><br><br>
+
+    <h3>Contact Info</h3>
+    <label>Email</label><br>
+    <input type="email" placeholder="name@example.com"><br><br>
+
+    <label>Address</label><br>
+    <input type="text" value="7 Houndstooth Rd."><br><br>
+
+    <label>City</label><br>
+    <input type="text" value="London"><br><br>
+
+    <label>Region</label><br>
+    <input type="text"><br><br>
+
+    <label>Postal Code</label><br>
+    <input type="text" value="WG2 7LT"><br><br>
+
+    <label>Country</label><br>
+    <select>
+      <option>Russian Federation</option>
+    </select><br><br>
+
+    <label>US Home Phone</label><br>
+    <input type="text" value="(234)234-2342"><br><br>
+
+    <label>Photo</label><br>
+    <input type="text" value="EmpID9.bmp"><br><br>
+
+    <h3>Optional Info</h3>
+    <label>Notes</label><br>
+    <textarea rows="5" cols="50">Anne has a BA degree in English from St. Lawrence College.
+She is fluent in French and German.ZZZ</textarea><br><br>
+
+    <label>Preferred Shift</label><br>
+    <input type="checkbox"> Regular
+    <input type="checkbox" checked> Gravy Yard <br><br>
+
+    <label>Active?</label>
+    <input type="checkbox" checked><br><br>
+
+    <label>Are you human?</label><br>
+    <b>TIDAWO</b><br>
+    <input type="text"><br><br>
+
+    <button type="submit">Submit</button>
+    <button type="reset">Cancel</button>
+  </form>
+</body>
+</html
